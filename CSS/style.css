@@ -23,7 +23,21 @@ html {
 }
 body {
     font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: beige;
+}
+ul, ol {
+    list-style-position: outside;
+    margin-left: 1.5em;
 
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 0.75em;
+}
+li {
+    padding-left: 1em;
 }
 /*========================================================================================*/
 
@@ -32,6 +46,18 @@ body {
 
 /* TYPOGRAPHY */
 /*========================================================================================*/
+h1 {
+    font-size: 3rem;
+}
+h2 {
+    font-size: 2rem;
+}
+h1, h2 {
+    font-family: 'Times New Roman', Times, serif;
+}   
+h1, h2, h3, .section-tblDesc {
+    margin-bottom: 0.75em;
+}
 /*========================================================================================*/
 
 
@@ -40,7 +66,13 @@ body {
 /* LAYOUT */
 /*========================================================================================*/
 main {
-
+    background-color: white;
+    border-radius: 0.75em;
+    padding: 2em;
+    width: 50%;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2em;
 }
 /*========================================================================================*/
 
@@ -49,5 +81,30 @@ main {
 
 /* SECTIONS */
 /*========================================================================================*/
-
+main img {
+width: 100%;
+height: auto;
+border-radius: 0.5em;
+}
+.main-prepTime {
+    background-color: pink;
+    border-radius: 0.5em;
+    padding: 1.5em;
+}
+table {
+    border-collapse: collapse;
+}
+tr {
+    border-bottom: 1px solid black;
+    
+}
+tr:last-child {
+    border-bottom: none;
+}
+table {
+    width: 100%;
+}
+td {
+    padding: 1em 1.5em;
+}
 /*========================================================================================*/
